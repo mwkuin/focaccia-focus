@@ -1,0 +1,184 @@
+<!--
+
++--------------------------------------+
+|                                      |
+|             Made with <3             |
+|          by Lunchbox Letters         |
+|                _______               |
+|               /       )              |
+|              /_____   |              |
+|             (  '   ) /               |
+|              |.  '| /                |
+|              |____|/                 |                      
+|                                      |
+|          Like bread, you too         |
+|             shall rise!              |
+|                                      |
++--------------------------------------+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Focaccia focus</h1>
+    </header>
+
+    <div id="pageContainer">
+
+        <section id="timerContainer">
+            <div class="titleContainer">
+                <h2>Timer</h2>
+            </div>
+
+            <div id="timerContent">
+                <div id="topContent">
+                    <h3 id="intervalDisplay" aria-live="polite">
+                        Work Session 1 of 5
+                    </h3>
+                
+                    <time id="timeDisplay">
+                        30:00
+                    </time>
+                </div>
+
+                <div id="focacciaMediaContainer">
+                    <video id="focacciaAnimation" src="images/Dough-resting.mp4" muted loop playsinline
+                        aria-hidden="true">
+                    </video>
+                </div>
+
+                <div id="currentStepContainer">
+                    <h4>
+                        Current step:
+                    </h4>
+                    <p id="recipeDisplay">Let the dough rest! In the meantime, get to work!</p>
+                </div>
+
+
+                <div id="buttonContainer">
+                    <button id="startPauseButton">
+                        Start
+                    </button>
+                    <button id="resetButton">
+                        Reset
+                    </button>
+                    <button id="animationButton" aria-pressed="true">
+                    Pause animation
+                    </button>
+                </div>
+            </div>
+
+            
+        </section>
+
+        <hr>
+
+        <section id="recipeContainer">
+            <div class="titleContainer">
+                <h2>Recipe</h2>
+            </div>
+            <div class="titleContainer">
+                <p>Based on Traci’s
+                    <span><a href="https://thekitchengirl.com/easy-focaccia-bread-recipe/">“Easy No-Knead Focaccia Bread Recipe”</a></span>
+                    from The Kitchen Girl.</p>
+            </div>
+
+            <div id="recipeContent">
+
+                <div id="accordionContainer">
+                    <details name="my-accordion" class="accordion">
+                    <summary class="accordion-header">Ingredients</summary>
+                        <div class="accordion-content">
+                            <ul>
+                                <li>2 ¼ cups Water</li>
+                                <li>1 packet Active Dry Yeast or Instant Yeast, or 2 ¼ teaspoons bulk yeast</li>
+                                <li>4 cups All Purpose Flour, 560 grams</li>
+                                <li>2 teaspoons Salt, about 10 grams</li>
+                                <li>6 tablespoons Extra Virgin Olive Oil</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <details name="my-accordion" class="accordion">
+                        <summary class="accordion-header">Phase 1, Pre-pomodoro: Prepare your dough.</summary>
+                        <div class="accordion-content">
+                            <ol>
+                            <li>Prep yeast water: Mix the ACTIVE DRY YEAST into the full 2¼ cups of 110°F warm water and let it sit for 5 minutes.
+                                If you’re using INSTANT YEAST or QUICK RISE YEAST, stir it into the warm water and move on to the next step.
+                            </li>
+                            <li>
+                                Mix the dough: In a large bowl, combine the FLOUR, SALT, YEAST WATER mixture, and half the OLIVE OIL.
+                                Stir until the dough is sticky and cohesive with no dry flour remaining.
+                                Drizzle a little OLIVE OIL over the dough, cover, and you're ready for your first 30 minute rest!
+                            </li>
+                        </ol>
+                        </div>
+                    </details>
+
+                    <!-- This item remains open on load -->
+                    <details name="my-accordion" class="accordion" open >
+                        <summary class="accordion-header">Phase 2, Pomodoro: Stretch and fold.</summary>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>
+                                    With oiled or wet fingers, lift one side of the dough and fold it over itself.
+                                    Give the bowl a quarter turn and repeat until the dough tightens without tearing.
+                                    Cover and rest for 30 minutes.
+                                    Repeat this stretch-and-fold process three more times, resting 30 minutes between each round.
+                                    As the dough becomes puffy and bubbly with each rise, handle it gently to preserve the air pockets.
+                                </li>
+                                <li>
+                                    Transfer and final rise: Use a 9x13 nonstick pan or a metal pan lined with parchment or well-oiled to prevent sticking.
+                                    Transfer the dough, drizzle with more oil, cover (I'm using an inverted baking sheet), and let rise in a warm spot for 30–60 minutes, until puffy, bubbly, and filled to the edges.
+                                </li>
+                            </ol>
+                        </div>
+                    </details>
+
+                    <details name="my-accordion" class="accordion" id="lastAccordion">
+                        <summary class="accordion-header">Phase 3, Post-pomodoro: Bake, cool, store.</summary>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>
+                                    Prep and bake: Preheat oven to 425°F. Oil your fingers and dimple the dough.
+                                    Add toppings and drizzle with more olive oil.
+                                    Bake for 20–25 minutes until golden brown.
+                                </li>
+                                <li>
+                                    Cool down: Let the bread cool in the pan on a cooling rack for 10 minutes.
+                                    Run a spatula around the edges and under it to loosen, then transfer the bread to the rack to finish cooling.
+                                    Serve warm or at room temperature.
+                                </li>
+                                <li>
+                                    Storage: Cool completely, and place in an airtight container or plastic bag for up to 5 days.
+                                    Refrigerate if using dairy toppings.
+                                </li>
+                            </ol>
+                        </div>
+                    </details>
+                </div>
+                
+                <div id="recipeImageContainer">
+                    <img class="illo" src="images/Bird-pouring-salt.png" alt="Simple black line art of a bird pouring a packet of salt into a bowl of dough.">
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+    <footer>
+        <p>Website made with <3 by Lunchbox Letters. Read the accompanying article <span><a href="https://www.example.com">here.</a></span></p>
+    </footer>
+
+</main>
+</body>
+</html>
